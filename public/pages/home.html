@@ -1,0 +1,80 @@
+import "./Home.css";
+
+function Home() {
+return (
+<div>
+    {/* Navbar */}
+    <nav className="navbar">
+        <div className="logo">
+            <h2>DEV CREATIONS</h2>
+        </div>
+
+        <ul className="nav-links">
+            <li>Home</li>
+            <li>Services</li>
+            <li>Events</li>
+            <li>Gallery</li>
+            <li>Blog</li>
+            <li>About Us</li>
+            <li>Careers</li>
+        </ul>
+
+        <button className="connect-btn">
+            Lets Connect
+        </button>
+    </nav>
+
+    {/* Hero Section */}
+    <section className="hero">
+        <div className="overlay">
+            <p className="tagline">
+                WE DESIGN. WE BUILD. <span>WE ELEVATE.</span>
+            </p>
+
+            <h1>
+                Your Vision.
+                <br />
+                <span>Our Strategy.</span>
+                <br />
+                Real Impact.
+            </h1>
+
+            <p className="description">
+                We turn bold ideas into powerful brands,
+                digital experiences and prints that
+                drive real results.
+            </p>
+
+            <div className="buttons">
+                <button className="project-btn">
+                    Start Your Project
+                </button>
+
+                <button className="story-btn">
+                    ▶ Watch Our Story
+                </button>
+            </div>
+
+            <div className="stats">
+                <div>
+                    <h2>50+</h2>
+                    <p>Projects</p>
+                </div>
+
+                <div>
+                    <h2>98%</h2>
+                    <p>Satisfaction</p>
+                </div>
+
+                <div>
+                    <h2>25+</h2>
+                    <p>Interactions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+);
+}
+
+export default Home;
